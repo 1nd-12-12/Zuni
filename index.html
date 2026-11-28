@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zuni — From Aryan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#080807;
+ color:#f6e9c9;
+ font-family:Poppins,sans-serif;
+ overflow-x:hidden;
+}
+:root{--gold:#d6b46b;--muted:#a99572}
+#particles{
+ position:fixed;inset:0;pointer-events:none;
+ z-index:0;overflow:hidden
+}
+.particle{
+ position:absolute;
+ width:3px;height:3px;
+ border-radius:50%;
+ background:#e4c47e;
+ opacity:.45;
+ animation:float linear infinite;
+}
+@keyframes float{
+ 0%{transform:translateY(105vh) scale(.5);opacity:0}
+ 20%{opacity:.6}
+ 100%{transform:translateY(-10vh) scale(1.5);opacity:0}
+}
+section{
+ position:relative;z-index:1;
+ min-height:100svh;
+ padding:100px 22px;
+ display:flex;align-items:center;
+ justify-content:center;text-align:center;
+}
+.hero{flex-direction:column}
+.tag{
+ color:var(--gold);letter-spacing:6px;
+ font-size:10px;text-transform:uppercase;
+ margin-bottom:28px;
+}
+.hero h1{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(65px,16vw,145px);
+ font-weight:500;letter-spacing:5px;
+ color:transparent;
+ background:linear-gradient(120deg,#8c6b35,#fff0bf,#b58b43);
+ background-clip:text;
+ -webkit-background-clip:text;
+ animation:reveal 2s ease both;
+}
+@keyframes reveal{
+ from{opacity:0;letter-spacing:30px;filter:blur(12px)}
+ to{opacity:1;letter-spacing:5px;filter:blur(0)}
+}
+.subtitle{
+ font-family:'Cormorant Garamond',serif;
+ font-style:italic;font-size:25px;
+ color:#d8c49d;margin-top:12px;
+}
+.line{
+ width:65px;height:1px;
+ background:var(--gold);
+ margin:35px auto;
+}
+.small{
+ color:#95876d;font-size:11px;
+ letter-spacing:3px;
+}
+.scroll{
+ position:absolute;bottom:35px;
+ font-size:10px;letter-spacing:4px;
+ color:#a99572;animation:pulse 2s infinite;
+}
+@keyframes pulse{50%{opacity:.35}}
+.content{max-width:720px}
+.heading{
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(43px,10vw,75px);
+ font-weight:400;line-height:1.1;
+}
+.heading em{color:var(--gold)}
+.paragraph{
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(21px,5vw,29px);
+ line-height:1.8;color:#c9bda6;
+ margin-top:30px;
+}
+.gold{color:var(--gold)}
+.name{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(55px,13vw,105px);
+ font-style:italic;
+ color:var(--gold);
+ text-shadow:0 0 35px #bd914b30;
+ margin:25px 0;
+}
+.nickname{
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(35px,8vw,65px);
+ color:#e9d8b2;
+ margin:20px 0;
+}
+.card{
+ border:1px solid #b48a483d;
+ background:linear-gradient(140deg,#ffffff08,#b58a4810);
+ padding:45px 25px;
+ border-radius:3px;
+ margin-top:35px;
+}
+button{
+ background:transparent;
+ color:var(--gold);
+ border:1px solid var(--gold);
+ padding:16px 35px;
+ letter-spacing:3px;
+ font-size:10px;
+ cursor:pointer;
+ transition:.4s;
+ margin-top:35px;
+}
+button:hover{
+ background:var(--gold);
+ color:#080807;
+ box-shadow:0 0 30px #d6b46b55;
+ transform:translateY(-4px);
+}
+#secret{
+ display:none;
+ margin-top:30px;
+ font-family:'Cormorant Garamond',serif;
+ font-size:26px;line-height:1.8;
+ color:#e8d5ad;
+}
+footer{
+ position:relative;z-index:1;
+ text-align:center;padding:50px 20px;
+ color:#a99572;font-size:10px;
+ letter-spacing:4px;
+}
+footer strong{
+ display:block;
+ font-family:'Playfair Display',serif;
+ font-size:30px;font-weight:400;
+ color:var(--gold);margin-top:15px;
+}
+.reveal{
+ opacity:0;transform:translateY(35px);
+ transition:1s ease;
+}
+.reveal.show{opacity:1;transform:translateY(0)}
+@media(max-width:480px){
+ section{padding:85px 20px}
+ .card{padding:35px 20px}
+}
+</style>
+</head>
+
+<body>
+<div id="particles"></div>
+
+<section class="hero">
+ <div class="tag">A little universe made for you</div>
+ <h1>ZUNI</h1>
+ <div class="subtitle">The girl with a thousand little wonders.</div>
+ <div class="line"></div>
+ <div class="small">BHOPAL · INDIA</div>
+ <div class="scroll">SCROLL TO FEEL THE MAGIC ↓</div>
+</section>
+
+<section>
+ <div class="content reveal">
+  <div class="tag">01 — A beautiful name</div>
+  <div class="heading">Some names are heard.<br>
+  <em>Some are felt.</em></div>
+  <div class="paragraph">
+   And then there is <span class="gold">Zuni.</span><br>
+   A name that somehow feels like<br>
+   a beautiful little poem.
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="content reveal">
+  <div class="tag">02 — Her little world</div>
+  <div class="name">Titli 🦋</div>
+  <div class="paragraph">
+   Just like a butterfly,<br>
+   may your world always be filled<br>
+   with beautiful colours,<br>
+   unexpected happiness and endless smiles.
+  </div>
+  <div class="line"></div>
+  <div class="nickname">Meerab</div>
+  <div class="paragraph">
+   A name with its own kind of magic.<br>
+   Different, beautiful and unforgettable.
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="content reveal">
+  <div class="tag">03 — A little message</div>
+  <div class="heading">Dear <em>Zuni,</em></div>
+  <div class="paragraph">
+   Bhopal has many beautiful stories,<br>
+   but somewhere in that city,<br>
+   there is a girl who deserves<br>
+   her own little fairytale.
+   <br><br>
+   Kabhi khud ko kam mat samajhna.<br>
+   Tumhari smile bhi kisi ka favourite moment ho sakti hai.
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="content reveal">
+  <div class="tag">04 — Something special</div>
+  <div class="heading">One last <em>thing...</em></div>
+  <div class="card">
+   <div class="small">A MESSAGE JUST FOR YOU</div>
+   <button onclick="showSecret()">OPEN YOUR SURPRISE ✨</button>
+   <div id="secret">
+    Zuni... ❤️<br><br>
+    You don't need to be perfect<br>
+    to be special.<br>
+    Just being yourself is enough.<br><br>
+    Stay the beautiful Titli you are.<br>
+    Keep smiling, keep shining.<br><br>
+    With a little warmth,<br>
+    <span class="gold">From Aryan.</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ MADE WITH A LITTLE MAGIC
+ <strong>From Aryan ♡</strong>
+ <div style="margin-top:20px">FOR ZUNI · TITLI · MEERAB</div>
+</footer>
+
+<script>
+// Golden floating particles
+const particleBox=document.getElementById('particles');
+for(let i=0;i<35;i++){
+ const p=document.createElement('span');
+ p.className='particle';
+ p.style.left=Math.random()*100+'%';
+ p.style.animationDuration=(8+Math.random()*14)+'s';
+ p.style.animationDelay=(-Math.random()*20)+'s';
+ p.style.opacity=Math.random()*.5;
+ particleBox.appendChild(p);
+}
+
+// Smooth reveal on scrolling
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('show');
+  }
+ });
+},{threshold:.15});
+
+document.querySelectorAll('.reveal').forEach(el=>{
+ observer.observe(el);
+});
+
+// Surprise message
+function showSecret(){
+ const secret=document.getElementById('secret');
+ secret.style.display='block';
+ secret.scrollIntoView({behavior:'smooth',block:'center'});
+ document.querySelector('button').textContent='MADE FOR YOU ❤️';
+}
+</script>
+</body>
+</html>
